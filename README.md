@@ -2,7 +2,7 @@
 
 # Hey, I'm Ethan 👋
 
-### Taking teenage code from `localhost` to the live internet — no credit card required.
+### From your laptop to the live internet! Free cloud for Teens.
 
 Founder of **[Sparkden](https://sparkden.org)** & **[The Spark Forward Foundation](https://thesparkforwardfoundation.org)** · 501(c)(3) Nonprofit · New Jersey
 
